@@ -1,0 +1,477 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - PasaCream</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .product-card {
+            transition: all 0.4s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .menu-image {
+            transition: transform 0.5s ease;
+        }
+
+        .product-card:hover .menu-image {
+            transform: scale(1.08);
+        }
+
+        .hero-bg {
+            background: linear-gradient(135deg, #fbcfe8, #fce7f3, #fff1f2);
+        }
+    </style>
+</head>
+
+<body class="bg-pink-50">
+
+<!-- NAVBAR -->
+<nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md shadow-sm border-b border-pink-100">
+
+    <div class="w-full max-w-7xl mx-auto px-2 sm:px-4 md:px-6
+                py-3 md:py-4 flex flex-nowrap justify-between items-center gap-2">
+
+        <!-- LOGO -->
+        <a href="index.html"
+           class="text-xs sm:text-base md:text-2xl lg:text-3xl
+                  font-extrabold text-pink-500 tracking-tight
+                  flex items-center gap-1 shrink-0 whitespace-nowrap">
+
+            <span>PasaCream</span>
+            <span class="text-lg sm:text-2xl md:text-3xl">🍦</span>
+
+        </a>
+
+        <!-- MENU NAVIGASI -->
+        <div class="flex flex-nowrap items-center justify-end
+                    gap-2 sm:gap-3 md:gap-6
+                    text-[9px] sm:text-xs md:text-base
+                    font-medium text-gray-600">
+
+            <a href="index.html"
+               class="hover:text-pink-500 whitespace-nowrap">
+                Home
+            </a>
+
+            <a href="about.html"
+               class="hover:text-pink-500 whitespace-nowrap">
+                About
+            </a>
+
+            <a href="menu.html"
+               class="hover:text-pink-500 whitespace-nowrap">
+                Menu
+            </a>
+
+            <a href="testimoni.html"
+               class="hover:text-pink-500 whitespace-nowrap">
+                Testimoni
+            </a>
+
+        </div>
+
+    </div>
+</nav>
+
+<!-- HERO BANNER -->
+<section class="hero-bg px-8 py-20 md:py-28">
+
+    <div class="max-w-6xl mx-auto text-center">
+
+        <p class="text-pink-500 font-bold tracking-[4px] uppercase">
+            Welcome to PasaCream
+        </p>
+
+        <h2 class="text-5xl md:text-7xl font-extrabold text-pink-600 mt-5 leading-tight">
+            Life Is Better <br>
+            With Ice Cream!
+        </h2>
+
+        <p class="text-gray-600 text-lg mt-6 max-w-2xl mx-auto leading-8">
+            Nikmati berbagai pilihan es krim dengan rasa
+            yang lezat, tekstur lembut, dan topping yang menggugah selera.
+            Temukan kebahagiaan dalam setiap scoop!
+        </p>
+
+        <a href="#produk"
+        class="inline-block bg-pink-500 hover:bg-pink-600 text-white
+        font-bold px-10 py-4 rounded-full mt-9 shadow-lg transition">
+            Lihat Menu Kami 🍨
+        </a>
+
+        <div class="flex justify-center gap-6 text-4xl mt-12">
+            <span>🍓</span>
+            <span>🍦</span>
+            <span>🍫</span>
+            <span>🍨</span>
+            <span>🫐</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PRODUK -->
+<section id="produk" class="container mx-auto px-8 py-20">
+
+    <div class="text-center mb-14">
+
+        <p class="text-pink-500 font-bold tracking-[3px] uppercase">
+            Our Special Menu
+        </p>
+
+        <h2 class="text-4xl md:text-5xl font-extrabold text-pink-600 mt-3">
+            Menu Es Krim Kami
+        </h2>
+
+        <p class="text-gray-500 mt-4">
+            Pilihan es krim spesial untuk menemani harimu 
+        </p>
+
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-10">
+
+        <!-- MIX CUP -->
+        <div class="product-card bg-white rounded-3xl shadow-lg overflow-hidden">
+
+            <div class="overflow-hidden relative">
+                <img src="image/eskrim3.jpg"
+                class="menu-image w-full h-64 object-cover"
+                alt="Mix Cup">
+
+                <span class="absolute top-4 left-4 bg-pink-500
+                text-white text-sm font-bold px-4 py-2 rounded-full">
+                    Best Seller ⭐
+                </span>
+            </div>
+
+            <div class="p-7">
+
+                <h3 class="text-2xl font-extrabold text-pink-600">
+                    Mix Cup
+                </h3>
+
+                <p class="text-gray-500 mt-3 leading-7">
+                    Perpaduan es krim dengan kombinasi rasa
+                    yang lezat dan menyegarkan.
+                </p>
+
+                <div class="flex justify-between items-center mt-6">
+
+                    <p class="text-2xl font-extrabold text-pink-500">
+                        Rp15.000
+                    </p>
+
+                    <span class="bg-pink-100 text-pink-600
+                    px-4 py-2 rounded-full text-sm font-bold">
+                        🍨 Favorite
+                    </span>
+
+                </div>
+
+            </div>
+        </div>
+
+        <!-- CORN ORIGINAL -->
+        <div class="product-card bg-white rounded-3xl shadow-lg overflow-hidden">
+
+            <div class="overflow-hidden">
+                <img src="image/eskrim4.jpg"
+                class="menu-image w-full h-64 object-cover"
+                alt="Corn Original">
+            </div>
+
+            <div class="p-7">
+
+                <h3 class="text-2xl font-extrabold text-pink-600">
+                    Corn Original
+                </h3>
+
+                <p class="text-gray-500 mt-3 leading-7">
+                    Es krim cone klasik dengan tekstur lembut
+                    dan rasa yang nikmat.
+                </p>
+
+                <div class="flex justify-between items-center mt-6">
+
+                    <p class="text-2xl font-extrabold text-pink-500">
+                        Rp10.000
+                    </p>
+
+                    <span class="bg-pink-100 text-pink-600
+                    px-4 py-2 rounded-full text-sm font-bold">
+                        🍦 Classic
+                    </span>
+
+                </div>
+
+            </div>
+        </div>
+
+        <!-- CORN VARIASI -->
+        <div class="product-card bg-white rounded-3xl shadow-lg overflow-hidden">
+
+            <div class="overflow-hidden relative">
+                <img src="image/eskrim5.jpg"
+                class="menu-image w-full h-64 object-cover"
+                alt="Corn Variasi">
+
+                <span class="absolute top-4 left-4 bg-pink-500
+                text-white text-sm font-bold px-4 py-2 rounded-full">
+                    Special Menu 💗
+                </span>
+            </div>
+
+            <div class="p-7">
+
+                <h3 class="text-2xl font-extrabold text-pink-600">
+                    Corn Variasi
+                </h3>
+
+                <p class="text-gray-500 mt-3 leading-7">
+                    Es krim cone dengan pilihan rasa menarik
+                    untuk pengalaman yang lebih istimewa.
+                </p>
+
+                <div class="flex justify-between items-center mt-6">
+
+                    <p class="text-2xl font-extrabold text-pink-500">
+                        Rp15.000
+                    </p>
+
+                    <span class="bg-pink-100 text-pink-600
+                    px-4 py-2 rounded-full text-sm font-bold">
+                        🍓 Special
+                    </span>
+
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PILIHAN RASA -->
+<section class="bg-white py-20 px-8">
+
+    <div class="text-center mb-14">
+
+        <p class="text-pink-500 font-bold tracking-[3px] uppercase">
+            Choose Your Flavor
+        </p>
+
+        <h2 class="text-4xl font-extrabold text-pink-600 mt-3">
+            Pilihan Rasa Es Krim 
+        </h2>
+
+        <p class="text-gray-500 mt-4">
+            Banyak rasa, banyak kebahagiaan!
+        </p>
+
+    </div>
+
+    <div class="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-5 gap-5">
+
+        <div class="bg-pink-50 p-6 rounded-3xl text-center hover:shadow-lg transition">
+            <div class="text-5xl">🍫</div>
+            <h3 class="font-bold text-pink-600 mt-4">Coklat</h3>
+        </div>
+
+        <div class="bg-pink-50 p-6 rounded-3xl text-center hover:shadow-lg transition">
+            <div class="text-5xl">🍓</div>
+            <h3 class="font-bold text-pink-600 mt-4">Stroberi</h3>
+        </div>
+
+        <div class="bg-pink-50 p-6 rounded-3xl text-center hover:shadow-lg transition">
+            <div class="text-5xl">🍨</div>
+            <h3 class="font-bold text-pink-600 mt-4">Vanila</h3>
+        </div>
+
+        <div class="bg-pink-50 p-6 rounded-3xl text-center hover:shadow-lg transition">
+            <div class="text-5xl">🍵</div>
+            <h3 class="font-bold text-pink-600 mt-4">Matcha</h3>
+        </div>
+
+        <div class="bg-pink-50 p-6 rounded-3xl text-center hover:shadow-lg transition">
+            <div class="text-5xl">🫐</div>
+            <h3 class="font-bold text-pink-600 mt-4">Blueberry</h3>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TOPPING -->
+<section class="container mx-auto px-8 py-20">
+
+    <div class="text-center mb-12">
+
+        <p class="text-pink-500 font-bold tracking-[3px] uppercase">
+            Extra Delicious
+        </p>
+
+        <h2 class="text-4xl font-extrabold text-pink-600 mt-3">
+            Tambahkan Topping Favoritmu! 
+        </h2>
+
+        <p class="text-gray-500 mt-4">
+            Buat es krimmu semakin spesial dengan topping pilihan.
+        </p>
+
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-5 gap-5">
+
+        <div class="bg-white rounded-2xl p-6 text-center shadow-md hover:shadow-xl transition">
+            <div class="text-4xl">🍪</div>
+            <h3 class="font-bold text-pink-600 mt-3">Oreo</h3>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 text-center shadow-md hover:shadow-xl transition">
+            <div class="text-4xl">🍫</div>
+            <h3 class="font-bold text-pink-600 mt-3">Choco Chips</h3>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 text-center shadow-md hover:shadow-xl transition">
+            <div class="text-4xl">🌈</div>
+            <h3 class="font-bold text-pink-600 mt-3">Sprinkle</h3>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 text-center shadow-md hover:shadow-xl transition">
+            <div class="text-4xl">🍬</div>
+            <h3 class="font-bold text-pink-600 mt-3">Marshmallow</h3>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 text-center shadow-md hover:shadow-xl transition">
+            <div class="text-4xl">🧀</div>
+            <h3 class="font-bold text-pink-600 mt-3">Keju</h3>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- UKURAN CUP -->
+<section class="bg-pink-100 py-20 px-8">
+
+    <div class="text-center mb-12">
+
+        <p class="text-pink-500 font-bold tracking-[3px] uppercase">
+            Choose Your Size
+        </p>
+
+        <h2 class="text-4xl font-extrabold text-pink-600 mt-3">
+            Ukuran Cup 
+        </h2>
+
+        <p class="text-gray-600 mt-4">
+            Pilih ukuran sesuai keinginanmu!
+        </p>
+
+    </div>
+
+    <div class="max-w-4xl mx-auto grid md:grid-cols-3 gap-7">
+
+        <div class="bg-white rounded-3xl p-8 text-center shadow-md hover:shadow-xl transition">
+            <div class="text-5xl">🥤</div>
+            <h3 class="text-2xl font-bold text-pink-600 mt-4">
+                Small
+            </h3>
+            <p class="text-gray-500 mt-2">
+                Ukuran kecil, cocok untuk camilan.
+            </p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-8 text-center shadow-xl border-2 border-pink-300">
+            <div class="text-5xl">🥤</div>
+            <h3 class="text-2xl font-bold text-pink-600 mt-4">
+                Medium
+            </h3>
+            <p class="text-gray-500 mt-2">
+                Ukuran sedang untuk menikmati lebih banyak rasa.
+            </p>
+            <span class="inline-block mt-4 bg-pink-100 text-pink-600 px-4 py-2 rounded-full text-sm font-bold">
+                Most Popular
+            </span>
+        </div>
+
+        <div class="bg-white rounded-3xl p-8 text-center shadow-md hover:shadow-xl transition">
+            <div class="text-5xl">🥤</div>
+            <h3 class="text-2xl font-bold text-pink-600 mt-4">
+                Large
+            </h3>
+            <p class="text-gray-500 mt-2">
+                Ukuran besar untuk pencinta es krim.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PENUTUP -->
+<section class="bg-white py-16 px-8 text-center">
+
+    <div class="max-w-3xl mx-auto">
+
+        <div class="text-5xl">🍦💗🍨</div>
+
+        <h2 class="text-4xl font-extrabold text-pink-600 mt-6">
+            Sweetness in Every Scoop!
+        </h2>
+
+        <p class="text-gray-500 mt-4 leading-8">
+            Yuk, temukan es krim favoritmu di PasaCream.
+            Karena setiap hari akan terasa lebih manis
+            dengan es krim kesukaanmu!
+        </p>
+     </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-pink-500 text-white text-center py-8">
+
+    <div class="mt-5">
+        <h3 class="font-bold text-lg">Contact Us</h3>
+
+        <p class="text-sm mt-2">
+            Nomor Telepon: 171756527
+        </p>
+
+        <p class="text-sm mt-2">
+            Alamat: Sumedang, JL. Pamulihan Nomor 145, Jawa Barat, Indonesia
+        </p>
+    </div> <br>
+
+    <div class="flex justify-center gap-6 text-sm mb-5">
+        <a href="index.html" class="hover:text-pink-200">Home</a>
+        <a href="about.html" class="hover:text-pink-200">About</a>
+        <a href="menu.html" class="hover:text-pink-200">Menu</a>
+    </div>
+
+    <p class="mt-5 text-sm">
+        © 2026 PasaCream. All Rights Reserved.
+    </p>
+
+    <p class="text-sm mt-2">
+        Created by PasaCream Team
+    </p>
+
+</footer>
+</body>
+</html>
